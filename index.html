@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100d20">
+
+    <title>تولدت مبارک زهرا!</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="rainbow"></div>
+        <div id="stars"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="brand">✦ زهرا ✦</div>
+        <div class="date">۱۲ آذر 🎂</div>
+    </header>
+
+
+    <!-- صفحه اول -->
+
+    <main class="hero">
+
+        <div class="unicorn unicorn-top">🦄</div>
+
+        <div class="hero-content">
+
+            <div class="small-tag">
+                ✨ روز تو ✨
+            </div>
+
+            <div class="rainbow-icon">🌈</div>
+
+            <h1>
+                تولدت
+                <span>مبارک!</span>
+            </h1>
+
+            <div class="name">زهرا</div>
+
+            <div class="separator">✧ ───── ✧</div>
+
+            <p class="description">
+                یه چیز باحال برات درست کردم، زهرا!
+                <br><br>
+                ✨ بیا ببینیمش ✨
+            </p>
+
+            <button id="enterButton" class="enter-button">
+                <span>بزن بریم!</span>
+                <span>✨</span>
+            </button>
+
+            <div class="hint"></div>
+
+        </div>
+
+        <div class="decoration decoration-one">⭐</div>
+        <div class="decoration decoration-two">💜</div>
+        <div class="decoration decoration-three">☁️</div>
+        <div class="decoration decoration-four">✨</div>
+        <div class="decoration decoration-five">🌸</div>
+
+    </main>
+
+
+    <!-- صفحه دوم: نامه و موسیقی -->
+
+    <section id="surpriseSection" class="surprise-section">
+
+        <div class="surprise-header">
+
+            <div class="surprise-emoji">🎉</div>
+
+            <div class="small-tag">
+                ✨ امروز روز توئه ✨
+            </div>
+
+            <h2>
+                تولدت مبارک
+                <span>زهرا جان! 💜</span>
+            </h2>
+
+        </div>
+
+
+        <!-- نامه تولد -->
+
+        <div class="letter-container" id="letterContainer">
+
+            <div class="letter-heading">
+                💌 یه نامه کوچولو برای تو
+            </div>
+
+            <button
+                class="envelope"
+                id="envelopeButton"
+                aria-expanded="false"
+                aria-label="باز کردن نامه تولد"
+            >
+
+                <span class="envelope-heart">♡</span>
+                <span class="envelope-text">برای زهرا</span>
+                <span class="envelope-hint">برای باز کردن لمس کن</span>
+
+            </button>
+
+            <div class="letter-paper" id="letterPaper">
+
+                <div class="letter-top">
+                    ✧ ۱۲ آذر ✧
+                </div>
+
+                <div class="letter-content">
+                    زهرا، تولدت مبارک! 🎂
+
+                    امیدوارم سال جدید زندگیت پر از اتفاق‌های خوب و لحظه‌هایی باشه که از ته دل خوشحالت می‌کنن.
+                    برات آرزو می‌کنم همیشه انگیزه‌ی دنبال کردن چیزهایی که دوست داری رو داشته باشی و توی مسیر رسیدن بهشون موفق باشی.
+                    امیدوارم آدم‌های خوبی سر راهت قرار بگیرن، تجربه‌های تازه‌ای به دست بیاری و روزهای قشنگ زیادی پیش روت باشه.
+                    اگه گاهی همه‌چیز طبق برنامه پیش نرفت، امیدوارم همیشه دلیلی برای ادامه دادن و لبخند زدن پیدا کنی.
+                    خلاصه که امیدوارم این سال برات پر از خنده، آرامش، پیشرفت و خاطره‌های دوست‌داشتنی باشه.
+                    از روز تولدت لذت ببر و حسابی بهت خوش بگذره! 💜
+                </div>
+
+                <div class="letter-signature">
+                    از طرف دوستای خوبت و
+                    <strong>LOL Family 🤙</strong>
+                </div>
+
+                <div class="letter-bottom">
+                    با آرزوی بهترین‌ها ✨
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- موزیک پلیر -->
+
+        <div class="birthday-card">
+
+            <div class="card-decoration">🦄</div>
+
+            <div class="card-title">
+                یه موسیقی برای این روز قشنگ
+            </div>
+
+            <div class="album-art" id="albumArt">
+                🌸
+            </div>
+
+            <div class="song-info">
+                <div id="songTitle">آهنگ شماره یک</div>
+                <small id="songArtist">موسیقی تولد</small>
+            </div>
+
+            <audio id="audioPlayer"></audio>
+
+            <div class="player-controls">
+
+                <button id="prevButton" aria-label="آهنگ قبلی">
+                    ⏮
+                </button>
+
+                <button id="playButton" class="play-button" aria-label="پخش">
+                    ▶
+                </button>
+
+                <button id="nextButton" aria-label="آهنگ بعدی">
+                    ⏭
+                </button>
+
+            </div>
+
+            <div class="volume-area">
+
+                <span>🔈</span>
+
+                <input
+                    id="volumeSlider"
+                    type="range"
+                    min="0"
+                    max="1"
+                    step="0.01"
+                    value="0.7"
+                    aria-label="میزان صدا"
+                >
+
+                <span>🔊</span>
+
+            </div>
+
+            <div class="playlist-title">
+                🎵 فهرست آهنگ‌ها
+            </div>
+
+            <div id="playlist" class="playlist"></div>
+
+        </div>
+
+
+        <!-- دکمه ورود به صفحه سوم -->
+
+        <button id="goToCardsButton" class="next-page-button">
+            بریم صفحه بعد! ✨
+        </button>
+
+
+        <div class="end-message">
+            <div>🌷</div>
+            امیدوارم امسال برات قشنگ‌تر از چیزی باشه که تصور می‌کنی.
+            <strong>تولدت مبارک!</strong>
+        </div>
+
+    </section>
+
+
+
+    <!-- صفحه سوم: سه کارت باحال -->
+
+    <section id="cardsPage" class="cards-page">
+
+        <div class="cards-header">
+
+            <div class="cards-decoration">
+                🌈 ✨ 🦄
+            </div>
+
+            <h2>سه تا کارت باحال!</h2>
+
+            <p>
+                هر کدوم رو خواستی باز کن و پیام داخلش رو بخون.
+            </p>
+
+        </div>
+
+
+        <div class="gift-grid">
+
+            <!-- کارت اول -->
+
+            <button class="gift-card" type="button">
+
+                <span class="gift-front">
+                    <span class="gift-icon">🎀</span>
+                    <span class="gift-label">کارت اول</span>
+                    <span class="gift-hint">بازم کن!</span>
+                </span>
+
+                <span class="gift-back">
+                    <span>🌷</span>
+                    <strong>آرزوی من</strong>
+                    <small>
+                        امیدوارم همیشه کلی دلیل برای لبخند زدن داشته باشی.
+                    </small>
+                </span>
+
+            </button>
+
+
+            <!-- کارت دوم -->
+
+            <button class="gift-card" type="button">
+
+                <span class="gift-front">
+                    <span class="gift-icon">🌈</span>
+                    <span class="gift-label">کارت دوم</span>
+                    <span class="gift-hint">بازم کن!</span>
+                </span>
+
+                <span class="gift-back">
+                    <span>✨</span>
+                    <strong>یه آرزوی دیگه</strong>
+                    <small>
+                        امیدوارم به چیزهایی که براشون تلاش می‌کنی برسی.
+                    </small>
+                </span>
+
+            </button>
+
+
+            <!-- کارت سوم -->
+
+            <button class="gift-card" type="button">
+
+                <span class="gift-front">
+                    <span class="gift-icon">🦄</span>
+                    <span class="gift-label">کارت سوم</span>
+                    <span class="gift-hint">بازم کن!</span>
+                </span>
+
+                <span class="gift-back">
+                    <span>💜</span>
+                    <strong>پیام آخر</strong>
+                    <small>
+                        امیدوارم امسال یکی از بهترین سال‌های زندگیت باشه!
+                    </small>
+                </span>
+
+            </button>
+
+        </div>
+
+
+        <div id="giftCounter" class="gift-counter">
+            هنوز هیچ کارتی باز نشده!
+        </div>
+
+<a href="game.html" class="game-entry-button">
+    صفحه بعد؛ بریم بازی کنیم! 🍋
+</a>
+        
+
+    </section>
+
+
+
+    <footer>
+        <span>با آرزوی یه سال قشنگ‌تر برای تو</span>
+        <span>♡</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+

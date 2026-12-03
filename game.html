@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیموبارون 🍋</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+    <main class="game-wrapper">
+
+        <header class="game-header">
+            <h1>🍋 لیموبارون!</h1>
+            <p>لیموها رو بگیر، مراقب سنگ‌ها باش!</p>
+        </header>
+
+        <section class="score-board">
+            <div>امتیاز: <span id="score">0</span></div>
+            <div>رکورد: <span id="bestScore">0</span></div>
+        </section>
+
+        <div class="game-area" id="gameArea">
+
+            <div class="game-player" id="player">
+                <img src="assets/images/zahra.png" alt="زهرا">
+            </div>
+
+            <div class="game-overlay" id="startScreen">
+                <h2>آماده‌ای؟</h2>
+                <p>لیموها رو جمع کن و از سنگ‌ها فرار کن!</p>
+                <button id="startButton">شروع بازی 🍋</button>
+            </div>
+
+            <div class="game-overlay hidden" id="gameOverScreen">
+                <h2>بازی تموم شد! 💜</h2>
+
+                <p>امتیازت: <span id="finalScore">0</span></p>
+
+                <button id="restartButton">
+                    دوباره بازی کن
+                </button>
+
+                <a href="final.html" class="final-entry-button">
+                    رفتن به صفحه آخر 💜
+                </a>
+            </div>
+
+        </div>
+
+        <div class="controls">
+            <button id="leftButton">⬅️</button>
+            <button id="rightButton">➡️</button>
+        </div>
+
+        <p class="game-hint">
+            با کلیدهای چپ و راست یا دکمه‌های پایین حرکت کن.
+        </p>
+
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>
